@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Running Shoes",
+    "category": "Footwear",
+    "price": 2499,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",
+    "description": "Comfortable and lightweight running shoes designed for everyday training and sports activities."
+  },
+  {
+    "id": 2,
+    "name": "Sports T-Shirt",
+    "category": "Apparel",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "description": "Breathable sports t-shirt made for comfort during workouts and outdoor activities."
+  },
+  {
+    "id": 3,
+    "name": "Dumbbell Set",
+    "category": "Gym Equipment",
+    "price": 1499,
+    "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85",
+    "description": "Durable dumbbell set suitable for strength training and home workouts."
+  },
+  {
+    "id": 4,
+    "name": "Football",
+    "category": "Accessories",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1614632537423-1e6c2e7e0b5b?auto=format&fit=crop&w=900&q=85",
+    "description": "Quality football suitable for practice, training and recreational matches."
+  },
+  {
+    "id": 5,
+    "name": "Sports Backpack",
+    "category": "Accessories",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85",
+    "description": "Spacious sports backpack to carry your gym essentials and daily accessories."
+  },
+  {
+    "id": 6,
+    "name": "Yoga Mat",
+    "category": "Gym Equipment",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?auto=format&fit=crop&w=900&q=85",
+    "description": "Non-slip yoga mat designed for yoga, stretching and fitness exercises."
+  },
+  {
+    "id": 7,
+    "name": "Tennis Racket",
+    "category": "Accessories",
+    "price": 1899,
+    "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=900&q=85",
+    "description": "Lightweight tennis racket suitable for beginners and recreational players."
+  },
+  {
+    "id": 8,
+    "name": "Training Shoes",
+    "category": "Footwear",
+    "price": 1999,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",
+    "description": "Flexible training shoes offering support and comfort during exercise."
+  },
+  {
+    "id": 9,
+    "name": "Resistance Bands",
+    "category": "Gym Equipment",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?auto=format&fit=crop&w=900&q=85",
+    "description": "Resistance bands for strength training, stretching and home fitness routines."
+  },
+  {
+    "id": 10,
+    "name": "Sports Track Pants",
+    "category": "Apparel",
+    "price": 1199,
+    "image": "https://images.unsplash.com/photo-1506629905607-d9d6a3f8f8f4?auto=format&fit=crop&w=900&q=85",
+    "description": "Comfortable track pants suitable for workouts, running and casual sportswear."
+  }
+]
